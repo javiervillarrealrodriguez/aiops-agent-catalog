@@ -1,0 +1,33 @@
+{
+  "catalogVersion": 1,
+  "agents": [
+    {
+      "id": "oncall-support",
+      "name": "Soporte al técnico de guardia",
+      "description": "Recibe una incidencia, busca procedimientos y casos parecidos (suyos y del panel), propone un plan ejecutable, pide la aprobación del técnico, ejecuta con un adaptador intercambiable y aprende de lo que se resuelve.",
+      "versions": [
+        {
+          "version": "0.5.0",
+          "url": "https://github.com/javiervillarrealrodriguez/aiops-agent-catalog/releases/download/oncall-support-v0.5.0/oncall-support-0.5.0.tar.gz",
+          "sha256": "b2fb6bb8fca7c9fb658d026ecc1131bf013c2f11b18a24bee4f1b644f582c8dc",
+          "size": 59440,
+          "requiredSchemaVersion": 5,
+          "actions": [
+            "simulado.consultar-estado",
+            "simulado.leer-registros"
+          ],
+          "writes": [
+            "cases",
+            "executions",
+            "approvals",
+            "documents",
+            "events",
+            "messages",
+            "conversations"
+          ],
+          "publishedAt": "2026-12-06T14:14:36.447Z"
+        }
+      ]
+    }
+  ]
+}
