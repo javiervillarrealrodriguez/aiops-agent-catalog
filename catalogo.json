@@ -89,6 +89,27 @@
             "conversations"
           ],
           "publishedAt": "2026-12-11T14:50:33.168Z"
+        },
+        {
+          "version": "0.7.2",
+          "url": "https://github.com/javiervillarrealrodriguez/aiops-agent-catalog/releases/download/oncall-support-v0.7.2/oncall-support-0.7.2.tar.gz",
+          "sha256": "57e2a4fee00d4ff15a6e74da5f807655933c1ee2a99f7f38bb826126e5d60264",
+          "size": 70649,
+          "requiredSchemaVersion": 5,
+          "actions": [
+            "simulado.consultar-estado",
+            "simulado.leer-registros"
+          ],
+          "writes": [
+            "cases",
+            "executions",
+            "approvals",
+            "documents",
+            "events",
+            "messages",
+            "conversations"
+          ],
+          "publishedAt": "2026-12-11T15:00:04.006Z"
         }
       ]
     }
