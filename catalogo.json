@@ -196,6 +196,23 @@
           "publishedAt": "2026-12-16T12:02:51.863Z"
         }
       ]
+    },
+    {
+      "id": "iac-change-management",
+      "name": "Gestión de cambios IaC",
+      "description": "Lleva un ticket aprobado a un cambio de Terraform controlado (rama, PR, ICI, bloqueo y plan en TC, puerta de políticas, aprobación y apply) y enseña en qué punto está cada ejecución. La pantalla es de solo lectura.",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "url": "https://github.com/javiervillarrealrodriguez/aiops-agent-catalog/releases/download/iac-change-management-v0.2.0/iac-change-management-0.2.0.tar.gz",
+          "sha256": "5770da7ae27bd24acfbd5480ba395ac48b200a8008acffd4c819e80be969f922",
+          "size": 75140,
+          "requiredSchemaVersion": 5,
+          "actions": [],
+          "writes": [],
+          "publishedAt": "2026-12-21T18:38:42.199Z"
+        }
+      ]
     }
   ]
 }
