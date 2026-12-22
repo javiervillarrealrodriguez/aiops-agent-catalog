@@ -233,6 +233,16 @@
           "actions": [],
           "writes": [],
           "publishedAt": "2026-12-21T18:38:42.199Z"
+        },
+        {
+          "version": "0.3.0",
+          "url": "https://github.com/javiervillarrealrodriguez/aiops-agent-catalog/releases/download/iac-change-management-v0.3.0/iac-change-management-0.3.0.tar.gz",
+          "sha256": "f6ed831d811f95a9d4c283255776db69796e924161e692ea422bd633432a6f1f",
+          "size": 91596,
+          "requiredSchemaVersion": 5,
+          "actions": [],
+          "writes": [],
+          "publishedAt": "2026-12-22T22:46:06.631Z"
         }
       ]
     }
